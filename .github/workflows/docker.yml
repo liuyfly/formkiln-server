@@ -28,7 +28,7 @@ jobs:
       - uses: actions/checkout@v7
       # arm64 (Apple silicon, Graviton): only the small runtime stage runs emulated; the jar is
       # built once on the runner's platform (see the Dockerfile).
-      - uses: docker/setup-qemu-action@v3
+      - uses: docker/setup-qemu-action@v4
       - uses: docker/setup-buildx-action@v4
       - uses: docker/login-action@v4
         if: github.event_name != 'pull_request'
